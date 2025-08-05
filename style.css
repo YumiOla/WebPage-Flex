@@ -1,0 +1,171 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+
+
+.box1{
+    
+    height: 300px;
+    width: 1700px;
+    background-image: linear-gradient(rgb(135, 152, 178),rgb(192, 128, 139));
+    display: flex;
+    justify-content: space-between;
+    bottom: 30px;
+    margin: 90px;
+   
+    
+}
+
+.inner1 {
+   
+    
+     margin: 50px;
+}
+
+.inner2{
+    display: flex;
+    margin: 125px 130px;
+}
+
+
+#text2{
+    position: relative;
+    top: 25px;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+
+#text1{
+    position: relative;
+    top: 25px;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+#num{
+    font-weight: bold;
+    font-size: 30px;
+}
+
+#text3{
+    position: relative;
+    top: 30px;
+    right: 99px;
+}
+
+#text4{
+    position: relative;
+    top: 30px;
+    right: 70px;
+}
+
+#text5{
+    position: relative;
+    top: 30px;
+    right: 105px;
+}
+
+
+
+.dart {
+    width: 30px;
+    height: 30px;
+    position: relative;
+    left: 90px;
+    bottom: 80px;
+    margin: 40px;
+}
+
+.chart{
+    width: 30px;
+    height: 30px;
+    position: relative;
+    left: 70px;
+    bottom: 80px;
+    margin: 40px;
+}
+
+
+.chart {
+    width: 30px;
+    height: 30px;
+}
+
+.star {
+    width: 50px;
+    height: 30px;
+    position: relative;
+    left: 105px;
+    bottom: 75px;
+    margin: 40px;
+    
+}
+
+.container2 {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    bottom: 140px; 
+    
+    margin: 10px auto 0 auto;
+    max-width: 1600px;
+    
+    
+}
+
+#box2{
+   
+    width: auto;
+    height: auto;
+    background-color: rgb(236, 244, 244);
+    margin: 30px;
+    box-shadow: 1px 2px rgb(165, 162, 149);
+    border-radius: 4px 4px;
+    
+    
+    
+   
+}
+
+#box3{
+    
+    width: auto;
+    height: auto;
+    background-color: aqua;
+    margin: 30px;
+    background-color: rgb(236, 244, 244);
+    box-shadow: 1px 2px rgb(165, 162, 149);
+    border-radius: 4px 4px;
+    
+}
+
+#box4{
+    
+    width: auto;
+    height: auto;
+    background-color: rgb(236, 244, 244);
+    margin: 30px;
+    box-shadow: 1px 2px rgb(165, 162, 149);
+    border-radius: 4px 4px;
+    
+}
+
+#box5 {
+    
+    width: auto;
+    height: auto;
+    background-color: rgb(236, 244, 244);
+    margin: 30px;
+    box-shadow: 1px 2px rgb(165, 162, 149);
+    border-radius: 4px 4px;
+    
+    
+}
+
+
+
+
